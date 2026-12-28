@@ -124,7 +124,7 @@ The project includes:
 📁 Project Structure
 
 Car-Purchasing-Price-Prediction
-/
+/|
 ├── Car Purchasing price prediction.ipynb
 ├── Car_Purchasing_Data.csv
 └── README.md
