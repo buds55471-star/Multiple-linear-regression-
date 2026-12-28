@@ -129,28 +129,6 @@ Car-Purchasing-Price-Prediction/
 ├── Car_Purchasing_Data.csv
 └── README.md
 
-🚀 How to Run This Project
-
-1. Clone this repository:
-
-git clone YOUR_GITHUB_REPOSITORY_URL
-
-2. Navigate to the project directory:
-
-cd Car-Purchasing-Price-Prediction
-
-3. Install the required libraries:
-
-pip install numpy pandas matplotlib seaborn scikit-learn jupyter
-
-4. Open Jupyter Notebook:
-
-jupyter notebook
-
-5. Open "Car Purchasing price prediction.ipynb" and run the cells.
-
-Note: Make sure the dataset "Car_Purchasing_Data.csv" is available in the project directory.
-
 📚 Key Learnings
 
 Through this project, I learned:
@@ -174,7 +152,7 @@ Through this project, I learned:
 
 👨‍💻 About Me
 
-I'm a BCA third-year student passionate about Artificial Intelligence and Machine Learning.
+I'm a BCA final year student passionate about Artificial Intelligence and Machine Learning.
 
 Currently, I'm building my knowledge in Python, Data Analysis, Statistics, and Machine Learning by working on practical projects.
 
