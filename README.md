@@ -121,13 +121,7 @@ The project includes:
 - Scatterplots for Net Worth vs. Car Purchase Amount.
 - Actual vs. predicted value analysis.
 
-📁 Project Structure
 
-Car-Purchasing-Price-Prediction
-/|
-├── Car Purchasing price prediction.ipynb
-├── Car_Purchasing_Data.csv
-└── README.md
 
 📚 Key Learnings
 
