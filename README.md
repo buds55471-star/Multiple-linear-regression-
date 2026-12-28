@@ -185,8 +185,7 @@ I believe that every project is an opportunity to learn, experiment, analyze mis
 Let's connect and learn together!
 
 - GitHub: https://github.com/buds55471-star
-- LinkedIn: https://www.linkedin.com/in/mir
-
+- LinkedIn: https://www.linkedin.com/in/mir-afjal-138504337
 ---
 
 ⭐ If you find this project interesting, consider giving this repository a star!
